@@ -15,7 +15,7 @@ Hands-on engineering portfolio documenting my work through the **[Google & Kaggl
 
 | Day | Topic | Core Concepts & Tech | Status | Folder |
 | :---: | :--- | :--- | :---: | :--- |
-| **Day 1** | **Introduction to Agents** | Single agents, Gemini + Google Search grounding, multi-agent orchestration patterns (`Sequential`, `Parallel`, `Loop`) | ⬜ Planned | [`day-01-intro-to-agents/`](day-01-intro-to-agents/) |
+| **Day 1** | **Introduction to Agents** | Single agents, Gemini + Google Search grounding, multi-agent orchestration patterns (`Sequential`, `Parallel`, `Loop`) | 🟡 In Progress | [`day-01-intro-to-agents/`](day-01-intro-to-agents/) |
 | **Day 2** | **Agent Tools & Interoperability (MCP)** | Custom Python function tools, Model Context Protocol (MCP), long-running operations & human-in-the-loop approvals | ⬜ Planned | [`day-02-tools-and-mcp/`](day-02-tools-and-mcp/) |
 | **Day 3** | **Context Engineering: Sessions & Memory** | Stateful sessions, working context compaction, cross-session persistent long-term memory | ⬜ Planned | [`day-03-sessions-and-memory/`](day-03-sessions-and-memory/) |
 | **Day 4** | **Agent Quality** | Observability (Logs, Traces, Metrics), trajectory & response evaluation, LLM-as-a-Judge | ⬜ Planned | [`day-04-observability-and-evals/`](day-04-observability-and-evals/) |
